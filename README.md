@@ -182,3 +182,8 @@ error while loading shared libraries: libluajit-5.1.so.2: cannot open shared obj
 [root@opsany openresty-1.17.8.2]# cd
 [root@opsany ~]# ln -s /usr/local/openresty-1.17.8.2/ /usr/local/openresty
 ```
+
+## Related
+
+For protecting legitimate proprietary nginx Lua (not WAF bypass), see [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer).
+
